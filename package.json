@@ -1,0 +1,30 @@
+{
+  "description": "OpenCode/magpie provider plugin: Kaggle Benchmarks Model Proxy (AI Models credit)",
+  "files": [
+    "index.mjs",
+    "README.md"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "magpie",
+    "magpie-plugin",
+    "kaggle"
+  ],
+  "license": "MIT",
+  "magpie": {
+    "name": "Kaggle",
+    "summary": {
+      "en": "Kaggle AI Models credit ($10/day, $100/month) as a provider. Paste a KGAT_ token once; the 2-hour proxy token renews itself.",
+      "zh": "把 Kaggle AI Models 额度（$10/天、$100/月）变成供应商。KGAT_ token 只粘一次，2 小时代理令牌自动续。"
+    }
+  },
+  "main": "./index.mjs",
+  "name": "opencode-kaggle-auth",
+  "type": "module",
+  "version": "0.2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hbfnjbb/opencode-kaggle-auth.git"
+  }
+}
